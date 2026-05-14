@@ -1,0 +1,7 @@
+ts=1735689600 lvl=INFO svc=api req_id=abc123 route=/v1/ping status=200 latency_ms=1.42
+timestamp=1735689601	level=WARN	service=api	request_id=def456	method=POST	path=/v1/orders	trace_id=aa11bb	cc=missing_field
+lvl=DEBUG msg="quoted value supports spaces" kv=still=parsed_after_first_equals
+lvl=INFO host=prod-42 pod=payments-7f88 msg=shutdown_requested reason=SIGTERM
+
+
+empty_line_above_and_below_checks_still_present

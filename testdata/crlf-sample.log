@@ -1,0 +1,2 @@
+lvl=START service=ingress region=us-east
+lvl=DONE duration_ms=19 ok=true
