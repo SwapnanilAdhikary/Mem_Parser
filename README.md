@@ -43,21 +43,3 @@ for record in parse_log_stream("lvl=INFO msg=hello\n", dialect, None) {
     // record.line.text, record.fields[..]
 }
 ```
-
-## Before publishing to crates.io
-
-1. Confirm the crate **`name`** is still free on [crates.io](https://crates.io/crates/memory-safe-parser).
-2. Replace **`authors`** / **`repository`** in `Cargo.toml` if your Git repo URL or contact details differ.
-3. Dry run:
-
-   ```bash
-   cargo publish --dry-run
-   ```
-
-4. Publish:
-
-   ```bash
-   cargo publish
-   ```
-
-See also the mmap safety notes in the `MappedFile` documentation in source.
