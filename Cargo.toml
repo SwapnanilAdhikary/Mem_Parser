@@ -1,18 +1,18 @@
 [package]
-name = "memory-safe-parser"
+name = "Mem_Parser"
 version = "0.1.0"
 edition = "2021"
 authors = ["Swapnanil Adhikary"]
 description = "Zero-copy log parser with mmap input, streaming lines, and optional bump arena AST"
 readme = "README.md"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/swapnaniladhikary/memory-safe-parser"
-documentation = "https://docs.rs/memory-safe-parser"
+repository = "https://github.com/SwapnanilAdhikary/Mem_Parser"
+documentation = "https://docs.rs/Mem_Parser"
 keywords = ["parser", "log", "mmap", "streaming", "zero-copy"]
 categories = ["parsing"]
 
 [lib]
-name = "memory_safe_parser"
+name = "Mem_Parser"
 path = "src/lib.rs"
 
 [dependencies]
